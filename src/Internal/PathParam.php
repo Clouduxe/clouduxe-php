@@ -7,7 +7,7 @@ namespace Clouduxe\Internal;
 /**
  * One path parameter, encoded. rawurlencode keeps "", "." and ".." as they are, and a server or proxy that normalises
  * the path would then walk out of the resource (/v1/services/../wallet is /v1/wallet), so those three are refused
- * before any request (P11.19 commit review, path traversal).
+ * before any request.
  *
  * @internal
  */

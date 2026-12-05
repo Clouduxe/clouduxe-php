@@ -59,7 +59,7 @@ final class Page implements \IteratorAggregate
             if ($page->nextCursor === null) {
                 throw new ApiError('The API answered hasMore true with no nextCursor, so the list cannot continue.');
             }
-            // Review N1 (P11.19): the same cursor back would ask for the same page for ever.
+            // the same cursor back would ask for the same page for ever.
             if ($page->nextCursor === $page->sent) {
                 throw new ApiError('The API answered hasMore true with the cursor it was sent, so the list cannot continue.');
             }

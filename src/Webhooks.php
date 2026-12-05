@@ -36,7 +36,7 @@ final class Webhooks
         Options::only($options, ['tolerance', 'now'], 'webhooks->verify');
         $tolerance = $options['tolerance'] ?? self::DEFAULT_TOLERANCE;
         $now = $options['now'] ?? time();
-        // P11.19 review M3: NaN would make every timestamp pass (|x| > NaN is false), so only finite values open the window.
+        // NaN would make every timestamp pass (|x| > NaN is false), so only finite values open the window.
         if (!(is_int($tolerance) || is_float($tolerance)) || !is_finite((float) $tolerance) || $tolerance < 0
             || !(is_int($now) || is_float($now)) || !is_finite((float) $now)) {
             throw new \InvalidArgumentException('tolerance must be a finite number of seconds, 0 or more, and now a finite unix time.');

@@ -18,7 +18,7 @@ final class CurlTransport implements Transport
         }
         $headers = [];
         $ch = curl_init();
-        // A local, deterministic failure (review N3): a LogicException, never a TransportFailure, so it is never retried.
+        // A local, deterministic failure: a LogicException, never a TransportFailure, so it is never retried.
         if ($ch === false) {
             throw new \LogicException('curl could not start a handle.');
         }

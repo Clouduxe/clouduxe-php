@@ -78,7 +78,7 @@ final class Clouduxe extends GeneratedClient
         if ($apiKey === null) {
             throw new \InvalidArgumentException('No API key: pass the apiKey option or set CLOUDUXE_API_KEY.');
         }
-        // P11.19 review M1: never echoed, so a key pasted with a line break cannot reach a message or a log, and a line
+        // never echoed, so a key pasted with a line break cannot reach a message or a log, and a line
         // break can never become a header of its own (libcurl does not check header values).
         if (!Options::headerSafe($apiKey)) {
             throw new \InvalidArgumentException('The API key holds a character an HTTP header cannot carry (printable ASCII, no spaces): check apiKey or CLOUDUXE_API_KEY.');
@@ -125,7 +125,7 @@ final class Clouduxe extends GeneratedClient
         if (!is_array($u) || !isset($u['scheme'], $u['host'])) {
             throw new \InvalidArgumentException('baseUrl is not a URL.');
         }
-        // P11.19 delta review N9: a user name or password in the URL would leak into an error and a log.
+        // a user name or password in the URL would leak into an error and a log.
         if (isset($u['user']) || isset($u['pass'])) {
             throw new \InvalidArgumentException('baseUrl must not carry a user name or password.');
         }

@@ -12,7 +12,7 @@ namespace Clouduxe\Internal;
  */
 final class Options
 {
-    /** What an HTTP header value may hold here: printable ASCII, no space (P11.19 review M1). */
+    /** What an HTTP header value may hold here: printable ASCII, no space. */
     public const HEADER_SAFE = '/\A[\x21-\x7e]+\z/';
 
     public static function headerSafe(#[\SensitiveParameter] mixed $value): bool
