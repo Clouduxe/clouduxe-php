@@ -1,0 +1,21 @@
+{
+    "name": "clouduxe/clouduxe-php",
+    "description": "The Clouduxe API for PHP: typed models, automatic idempotency keys and retries, auto-paging, action waits and webhook verification.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["clouduxe", "api", "sdk"],
+    "homepage": "https://docs.clouduxe.com/api",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Clouduxe\\": "src/"
+        }
+    },
+    "archive": {
+        "exclude": ["/tests", "/.gitattributes"]
+    }
+}

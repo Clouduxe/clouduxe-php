@@ -1,0 +1,3 @@
+# Only the library is published: Packagist builds the archive from the mirror repo's zipball, which leaves these out.
+/tests export-ignore
+/.gitattributes export-ignore
