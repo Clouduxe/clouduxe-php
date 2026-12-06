@@ -1,7 +1,7 @@
 # Clouduxe PHP SDK
 
-> **Status:** the Clouduxe API is live at `https://api.clouduxe.com`. This package is not on Packagist yet: until it is,
-> install it from this repository as a path or VCS repository. Make a token in your dashboard under Account, API tokens.
+> **Status:** the Clouduxe API is live at `https://api.clouduxe.com`. Install with `composer require clouduxe/clouduxe-php`
+> and make a token in your dashboard under Account, API tokens.
 
 The official PHP library for the Clouduxe API: order and manage your servers from your own code, or from the hosting
 control panel you run for your customers.
